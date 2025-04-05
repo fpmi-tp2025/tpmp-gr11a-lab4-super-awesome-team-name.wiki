@@ -1,1 +1,5 @@
-Welcome to the tpmp-gr11a-lab4-super-awesome-team-name wiki!
+- ФИО Влад
+— упражнение 1.2
+- ФИО Артем
+— упражнение 1.2
+- Ссылки на другие разделы wiki и материалы
